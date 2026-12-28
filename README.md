@@ -1,4 +1,4 @@
-# Python_Help_Techniques
+# python-help-techniques
 This is a repository for those who need help with Python. I collected some useful tips & technigues which helped me a lot.
 
 
